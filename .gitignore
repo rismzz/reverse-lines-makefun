@@ -1,0 +1,5 @@
+kit/
+__pycache__/
+*.tar.gz
+transcripts*.json
+node_modules/
